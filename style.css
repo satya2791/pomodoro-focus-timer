@@ -1,0 +1,63 @@
+*{
+    margin:0;
+    padding: 0;
+}
+body{
+    background-color: black;
+    color: white;
+}
+.title{
+    font-size: clamp(1.8rem, 7vw, 3.75rem);   /* was 60px */
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 46px;
+}
+.sessions {
+    max-width: 95%;                            /* added */
+    border: 1px solid white;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+.timer{
+    font-size: clamp(4rem, 22vw, 12rem);       /* was 200px */
+    margin: 25px;
+    text-align: center;
+}
+
+.focus,
+.short,
+.long {
+    padding: 5px;
+    margin: 5px;
+    font-size: 25px;
+    border-radius: 5px;
+    background: transparent;
+    color: white;
+    border: 1px solid transparent;
+    cursor: pointer;
+}
+
+.focus:hover,
+.short:hover,
+.long:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.buttons{
+    text-align: center;
+}
+.pause,.start,.reset{
+    padding: 10px;
+    margin: 10px;
+    font-size: 30px;
+    border-radius: 10px;
+    border: 1px solid black;
+}
